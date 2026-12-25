@@ -67,6 +67,7 @@ Write several hooks before designing anything, then pick one. A hook passes if a
 - Use real carousels by marketers, social media people and UGC creators. The list is in Part 3.
 - Take the structure or the feel from a reference: how it is laid out, how it moves from slide to slide, how the photos sit. Never copy a whole post.
 - Give every carousel in a batch its own look. The six use six different formats.
+- Save the link of each reference. It goes in the source list.
 
 | Set | Format | Reference it came from |
 |---|---|---|
@@ -113,6 +114,19 @@ Section 9.
 - Show the tip as well as saying it. Set 1 slide 2 crosses out a weak bio and puts a better one beside it.
 
 ## 5. Copy rules
+
+### Never make it up
+
+Ajeet's words: "Also pick carousels from other creators as well who post in the same niche" and "show the links of referecne for cvalidation".
+
+- The idea, each tip, the headline shape and the layout come from real carousels or reels by creators in the niche.
+- If no creator has covered the topic, say so and suggest one that has been covered.
+- Take the topic and tips mostly from one source and the slide order from another. Do not copy full sentences.
+- Match how the source creator writes: line length, how direct it is, how they number things. Leave out their catchphrases, names and numbers.
+- We have no carousel fingerprint file yet. The nearest is `brandwithjoel_fingerprint.md` in the content bank, for numbered visual guides.
+- Hand over a source list with every set: slide, creator, link, what was taken.
+
+This applies from the next batch. The tips and example lines in the six sets in Part 2 were our own wording.
 
 ### On the slides
 
@@ -281,12 +295,13 @@ The build script also checks for missing images, text near an edge, text touchin
 | "Put yourself in an audit loop" | Section 8 |
 | "keep the font like exactly consistently same as the brand" | The three website fonts only |
 | "mae them a bit more visual", "not just text" (Hemanya) | Show the tip as an object or picture |
+| "dont invent methods", "show the links of referecne for cvalidation" | Every tip has a creator and a link |
 
 ## 11. Prompt for a new chat
 
 Attach this file, then paste this.
 
-> Read the attached 8x Social carousel protocol. Make [NUMBER] new carousels for @_8xsocial. The topic is [TOPIC, or "suggest topics first"]. At least [NUMBER] should be written for brands. First give me the hook options and the exact words for all five slides of each, plus the caption, and wait for my yes. Then build them following sections 6 and 7, with a different format for each. Run the audit loop in section 8 until a full pass finds nothing. Show me the finished slides before you publish or post anything.
+> Read the attached 8x Social carousel protocol. Make [NUMBER] new carousels for @_8xsocial. The topic is [TOPIC, or "suggest topics first"]. At least [NUMBER] should be written for brands. Do not make up topics, tips or examples. Pick them from real creators in the niche, and if there is no source, say so. First give me the hook options and the exact words for all five slides of each, plus the caption and a source list with links, and wait for my yes. Then build them following sections 6 and 7, with a different format for each. Run the audit loop in section 8 until a full pass finds nothing. Show me the finished slides before you publish or post anything.
 
 ---
 

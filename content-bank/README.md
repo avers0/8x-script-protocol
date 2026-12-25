@@ -170,6 +170,12 @@ Download these to sort and filter.
 - [DewrDRGtsgg.txt](5-creators/C46-DewrDRGtsgg.md)
 - [DfKevryNxIO.txt](5-creators/C47-DfKevryNxIO.md)
 - [DgfXawbt8Eg.txt](5-creators/C48-DgfXawbt8Eg.md)
+- [fingerprints_README.md](5-creators/C49-fingerprints_README.md)
+- [brandwithjoel_fingerprint.md](5-creators/C50-brandwithjoel_fingerprint.md)
+- [itsmorganashleigh_fingerprint.md](5-creators/C51-itsmorganashleigh_fingerprint.md)
+- [mollystovold_fingerprint.md](5-creators/C52-mollystovold_fingerprint.md)
+- [saakshiityaagii_fingerprint.md](5-creators/C53-saakshiityaagii_fingerprint.md)
+- [sanikajain395_fingerprint.md](5-creators/C54-sanikajain395_fingerprint.md)
 
 ## Spreadsheets as text
 

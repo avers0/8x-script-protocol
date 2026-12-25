@@ -71,6 +71,113 @@ Short scripts fold the first four into two or three sentences. That is fine as l
 - Prefer formats people save.
 - Default: take the topic and the reason it worked, never the words. The exception is when Ajeet asks to keep the source wording, as with the @foremansalesman rewrites.
 
+### Never make it up. Pick it from the creators
+
+Ajeet's words: "basically dont make up tips and stuffs aby yourself at all" and "dont invent anything by youself". This rule comes before every other writing rule in this file.
+
+1. **Everything has a source.** The topic, each tip, the hook shape, each example and each joke come from a real creator's reel. The only things we add are the 8x line, from the confirmed facts, and the follow line.
+2. **Look in our own storage first.** Then use treg to pull new reels from creators in the niche.
+3. **No source, no line.** If no creator has made the topic or said the tip, say so and stop. Do not fill the gap.
+4. **Answer "where did you pick this from".** Every line needs an answer. If it has none, cut it.
+5. **Main source 60 to 80%, the rest from someone else.** The topic and most of the tips come from one reel. The remaining 20 to 40% comes from other creators' reels.
+6. **Take the roadmap from a different creator.** The order the points arrive in comes from another reel, so the script does not feel like a ripoff.
+7. **No full sentences copied.** The exception is the @foremansalesman rewrites, where Ajeet asked to keep the wording.
+8. **Leave the person behind.** No signature lines, names, clients, numbers or personal stories from the creator.
+9. **Stay near the original length.** Give each point the time it deserves. The strongest tip gets the most seconds.
+
+Hand this table over with every script, below it and never inside it:
+
+| Line or tip | Creator and reel link | Views | What was taken |
+|---|---|---|---|
+| Hook | | | Shape, topic or both |
+| Tip 1 | | | |
+| Order of points | | | Structure only |
+
+Mark anything without a source as "no source found" so Ajeet can decide.
+
+### Linguistic fingerprint
+
+A fingerprint is the repeatable way a creator talks: how long the sentences are, how fast proof arrives, which words join two points, how they number things, how they close. Pick one creator's fingerprint before writing and keep it for the whole script.
+
+**How to use it**
+
+1. Choose the voice. 8x Business uses Christian (@dibratto). 8x Sales uses @foremansalesman. Use another voice only when the topic suits it better.
+2. Open the fingerprint file and read about ten of that creator's transcripts.
+3. Choose the reel type from the table below, so the opener and the shape fit the topic.
+4. Write. Give each part of the fingerprint room: the opener, the proof line, the joining words, the numbering, the one moment of personality, the close.
+5. Read it aloud beside a real transcript. If the words are weaker than theirs, rewrite it. The hook has to be as sharp as theirs.
+
+**What the strong reels share**
+
+- They are scripted and fast, about 3.55 to 3.8 words a second, with no filler words.
+- They say the shape first ("three parts"), then mark each point as it comes.
+- The credential is one line after the hook, never the first line.
+- One line in the middle makes the viewer wait for the next point.
+- The close is short and flat.
+- "Follow" works better than a comment keyword, unless the keyword gets them something real.
+
+**Christian (@dibratto), for 8x Business**
+
+| Part | What he does |
+|---|---|
+| Sentence length | About 12 words on average, and one in five is five words or fewer |
+| Who he talks to | "You" about three times as often as "I" |
+| Mood | Commands and flat statements. Questions are about 3% of sentences. No hedging, no warm-up |
+| Proof | By the second to fourth line, one line long. Almost every claim has a number |
+| Joining words | "Number one", "next", "finally", "in other words", "for you, that means" |
+| Personality | One spike per reel, no more |
+| Word choice | Plain and sure of itself: "super underrated", not "highly effective" |
+| Close | One idea, then a hard stop |
+| Weak openers for him | Time limits, "this is going to sound made up", news, starting on his credentials |
+
+His numbers and clients never come across. In our scripts, use a number only if it is ours and confirmed. If there is none, make the claim without one.
+
+**@foremansalesman, for 8x Sales**
+
+Measured from the 29 transcripts we have stored, a few of which are re-posts. No fingerprint file existed for this creator before.
+
+| Part | What they do |
+|---|---|
+| Length | About 180 words, from 108 to 245 |
+| Sentence length | About 9 words on average, and more than one in four is five words or fewer |
+| Who they talk to | "You" about ten times as often as "I" |
+| Openers | A company fact with a number, a blunt command, "Imagine", a direct question, or a line a prospect says |
+| Turn | "But" turns the story in 20 of the 29 |
+| Shape | Strange fact, the "but", what changed, the result, "here's the sales lesson", one thing to do, follow |
+| Close | A clear follow line in 26 of the 29 |
+| Leave out | "Day X", "follow for Day X" and "because now you know" |
+
+**What to use when**
+
+| The topic is | Use this shape |
+|---|---|
+| A plan or a result over time | "If you want X", the promise, proof, steps, then the promise again |
+| A mistake, a trend or AI slop | A complaint, a line on why you would know, the bad line quoted, the fix |
+| A craft skill | A numbered method, or the same line improved from 0/10 to 10/10 |
+| One simple rule | Say how simple it is, then show it working |
+| Platform news | "I read the whole thing for you", then what it means for the viewer |
+| A list or menu | Item one is the hook |
+| Satire | Say it straight-faced and quote the thing being mocked |
+| A giveaway | Only when the thing exists and someone will send it |
+| Not sure | "If you want X", or the complaint |
+
+**Other voices we have studied**
+
+| Creator | Borrow for |
+|---|---|
+| @mollystovold | Warm coaching, before and after lines, numbered fixes |
+| @saakshiityaagii | Straight-faced satire and mock lessons. Closest to Drishti's audience |
+| @itsmorganashleigh | Hot takes, top lists, the money angle |
+| @brandwithjoel | Silent step-by-step visual guides. Also useful for carousels |
+| @sanikajain395 | A dreaded question on screen, then "most people say this, say that instead" |
+| @robin_linkerpro | Fast lists people save |
+
+**Wording Ajeet has approved:** "use the exact same words", "you can't search them anymore", "that works on instagram", "that update is old", "kills your post dead", "super underrated. nobody does it.", "that's literally all you have to do."
+
+**Adding a new creator:** collect at least ten transcripts, count sentence length and "you" against "I", list the openers with their views, note the joining words and closes, then save it as a file in the same format.
+
+**Where the files are:** `dibratto_fingerprint.md`, `dibratto_glossary.md` and `virality_playbook_fingerprint_glossary.md`, plus one file each for Joel, Morgan, Molly, Saakshi and Sanika in `content-bank/5-creators/`.
+
 ## 3. 8x Sales protocol
 
 ### Step by step
@@ -84,7 +191,7 @@ Short scripts fold the first four into two or three sentences. That is fine as l
    - "If your sales pitch is a list of features, watch how this company sold blenders."
    - "If you called a lead once and gave up, they've probably forgotten you."
 6. **Tell the story** in short spoken paragraphs.
-7. **Turn it into something to do.** One action the viewer can take on their next call or demo, with the exact words to say when possible.
+7. **Turn it into something to do.** One action the viewer can take on their next call or demo, with the exact words to say when possible. Take it from the source reel or another sales creator's reel. Do not make one up.
 8. **Add one 8x Sales line** near the end, tied to the lesson and taken from the confirmed facts.
 9. **Ask for the follow** in plain words: "Follow @8x_sales for more sales lessons like this."
 10. **Write the caption.**
@@ -162,6 +269,8 @@ The Day 21 "10K in 20 days" reel is about the creator's own account and does not
 - [ ] Is the follow ask clear?
 - [ ] Is the caption four lines or fewer, with nothing repeated from the script?
 - [ ] Are unverified figures and added parts flagged?
+- [ ] Does every tip have a creator and a reel link in the source table?
+- [ ] Does it sound like @foremansalesman when read aloud beside a real transcript?
 
 ## 4. 8x Business protocol
 
@@ -173,9 +282,9 @@ The Day 21 "10K in 20 days" reel is about the creator's own account and does not
 4. **Split the borrowing.** Keep the topic and 60 to 80% of the tips from the source, and take the structure from a different creator. Blend at least two creators and never copy one.
 5. **Find something to judge.** Collect six to ten bad examples that founders really write. If it does not make a viewer wince a little, choose another.
 6. **Pick the fix**: a person, a number or a moment.
-7. **Write it in Christian's (dibratto's) sentence style**, without the catchphrases, clients or numbers.
+7. **Write it in Christian's (dibratto's) linguistic fingerprint** from section 2, without the catchphrases, clients or numbers.
 8. **Go line by line.** Does it make sense, is it true, would a person say it, is it cringe?
-9. **Deliver clean**, with the source reels and any open questions kept outside the script.
+9. **Deliver clean**, with the source table from section 2 and any open questions kept outside the script.
 
 The longer ten-step version, with worksheet and prompt, is `8x_reel_subtopic_protocol.md` in Part 3. The one-page blueprint is `reel_script_blueprint.docx`.
 
@@ -251,7 +360,7 @@ Three lines with a blank line between each. Line 1 states the topic. Line 2 star
 | Founder and Employee Branding | Demand |
 | 8x Inside Out | Convert |
 
-### Eight tests before handing over
+### Nine tests before handing over
 
 | Test | Question |
 |---|---|
@@ -263,6 +372,7 @@ Three lines with a blank line between each. Line 1 states the topic. Line 2 star
 | Where from | Can you say where the line came from? |
 | Coffee | Would you say it to a friend across a table? |
 | One idea | Is there only one? |
+| Fingerprint | Read beside a real transcript, does it sound like the chosen creator? |
 
 ## 5. When two rules disagree
 
@@ -280,6 +390,7 @@ The files in Part 3 were written at different times, so some contradict each oth
 | Caption length | Varies | 8x Sales four lines at most, 8x Business three |
 | Lowercase scripts | Spoken lines in lowercase | Either. Match what the last approved script did |
 | Copying words | Never copy the source's words | Still true, except @foremansalesman rewrites, where Ajeet asked to keep them |
+| Signature phrases | A creator's catchphrases are fine to use | Leave them out. Take the tips and the rhythm. The approved wording in section 2 is fine |
 
 ## 6. What Ajeet's feedback changed
 
@@ -292,6 +403,12 @@ The files in Part 3 were written at different times, so some contradict each oth
 | "in the sales one make sure it's about sales" | The lesson test in step 2 |
 | "the hooks are the only part that is good" | Read real transcripts before writing the body, and stop putting a joke on every line |
 | "avoid inventing topics" | Find another creator's reel on the topic first |
+| "basically dont make up tips and stuffs aby yourself at all" | Every tip comes from a creator's reel |
+| "where did you pick this from" | A source table goes with every script |
+| "the original should be in a range of 60-80% the rest you can inject from some other script" | One main source, the rest from other creators |
+| "write acc to he linguistic fingerprint of these guys" | Pick one creator's fingerprint before writing |
+| "very weak words he uses way better words" | Compare with a real transcript and rewrite weak lines |
+| "don't copy the signature style" | Take the tips and rhythm, leave the catchphrases |
 
 ## 7. Prompt for a new chat
 
@@ -299,11 +416,11 @@ Attach this file, then paste one of these.
 
 **8x Sales**
 
-> Read Part 1 of the attached file, sections 2, 3 and 5. Pick one unused reel from the @foremansalesman tracker and find its transcript in Part 3. Rewrite it for 8x Sales following section 3 step by step. Give me voiceover text and a caption of four lines at most. After the script, list what you added, which figures are unverified, and any 8x claim that is not on the confirmed list.
+> Read Part 1 of the attached file, sections 2, 3 and 5. Pick one unused reel from the @foremansalesman tracker and find its transcript in Part 3. Rewrite it for 8x Sales following section 3 step by step. Use the @foremansalesman fingerprint in section 2. Do not make up tips, stories or examples. If something is missing, find it in another sales creator's reel or tell me there is no source. Give me voiceover text and a caption of four lines at most. After the script, give me the source table from section 2, then list what you added, which figures are unverified, and any 8x claim that is not on the confirmed list.
 
 **8x Business**
 
-> Read Part 1 of the attached file, sections 2, 4 and 5. The topic is [TOPIC]. Find two to five real reels on it in Part 3 and tell me which ones and their views. Then write one script for Drishti, 175 to 225 words, following section 4 step by step. Add a three-line caption. After the script, list your sources and anything I need to confirm.
+> Read Part 1 of the attached file, sections 2, 4 and 5. The topic is [TOPIC]. Find two to five real reels on it in Part 3 and tell me which ones and their views. Then write one script for Drishti, 175 to 225 words, following section 4 step by step and Christian's fingerprint in section 2. Do not make up topics, tips or examples. Pick all of them from the creators' reels, 60 to 80% from one and the rest from others. If there is no source, say so and stop. Add a three-line caption. After the script, give me the source table from section 2 and anything I need to confirm.
 
 ---
 
